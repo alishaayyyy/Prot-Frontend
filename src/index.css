@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #0f172a;
+  --color-light-bg: #f8fafc;
+  --color-accent-cyan: #38bdf8;
+}
+
+/* Dark mode utility for v4 */
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[var(--color-light-bg)] text-slate-900 transition-colors duration-500;
+}
+
+.dark body {
+  @apply bg-[var(--color-dark-bg)] text-slate-100;
+}
